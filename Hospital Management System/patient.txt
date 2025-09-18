@@ -1,0 +1,4 @@
+Sara, Smith, 20, 07012345678, B1 234, Fever, Corona 
+Mike, Jones, 37, 07555551234, L2 2AB, Headache, Migraine 
+Daivd, Smith, 15, 07123456789, C1 ABC, Vomitting, Infection 
+ram, hari, 12, 394843, 3dsf, cough, corona 
